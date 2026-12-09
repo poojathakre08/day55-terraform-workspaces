@@ -1,0 +1,40 @@
+# Local .terraform directories and downloaded provider plugins
+**/.terraform/*
+
+# State files and workspace state directories (never commit state to Git)
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+terraform.tfstate.d/
+
+# Crash log files
+crash.log
+crash.*.log
+
+# Exclude sensitive variable files, while keeping non-secret lab examples tracked
+*.tfvars
+*.tfvars.json
+!dev.tfvars
+!test.tfvars
+!*.example.tfvars
+
+# Ignore override files (local developer overrides)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI configuration files
+.terraformrc
+terraform.rc
+
+# Generated local lab output files
+dev.txt
+test.txt
+default.txt
+
+# OS and editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+env_message = "Test environment active - automated checks running."
